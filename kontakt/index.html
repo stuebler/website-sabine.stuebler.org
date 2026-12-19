@@ -1,0 +1,60 @@
+<!--
+Ich möchte ein Kontaktformular, indem schon mal automatisch aus der URL ?from= übernommen wird. Bei "loetkurs", "amteurfunk", "personenbetreuung", "sabine", soll eine Email an webersab@hotmail.com gesendet werden. Bei "moritz", "4c", "city" an moritz@stuebler.org, und bei "georg" an georg.stuebler@gmail.com. Dieses "from" soll auch in der automatisch übermittelten Mail stehen, unter dem Punkt "Kontaktformular bekommen von:" Wenn dieses Feld nicht angegeben wird, eine Mail an admin@stuebler.org, unter der Angabe dass nichts angegeben wurde, damit ich dass dann weiterleiten kann.
+
+Der Nutzer soll seine Mailadresse oder NUR bei ?from=[alle sabine types]
+-->
+
+<!DOCTYPE html>
+
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt – Sabine Stübler</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="https://assets.stuebler.org/style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="page-sabine">
+
+<header class="navbar">
+  <div class="nav-left">
+
+    <img class="nav-logo" src="/logo.png" alt="Logo">
+    
+    <a href="/" class="nav-item">
+      <i class="fa-solid fa-home"></i>
+      <span>Home</span>
+    </a>
+  </div>
+</header>
+
+
+<header class="page-header">
+    <h1>Kontakt</h1>
+    <p>Sabine Stübler</p>
+</header>
+
+<main class="big-content">
+<section class="big-card">
+
+    <h3>Bitte wählen Sie die Kategorie ihrer Kontaktaufnahme:</h3>
+
+    <a class="long-button" href="personenbetreuung">Personenbetreuung</a>
+    <p></p>
+    <a class="long-button" href="loetkurs">Lötkurs</a>
+    <p></p>
+    <a class="long-button" href="amatuerfunk">Amatuerfunk</a>
+
+    <h3>Sie können mich auch telefonisch unter <a href="tel:+436602515271"><span style="text-decoration: underline;">+43 660 2515271</span></a> erreichen.
+</section>
+</main>
+
+<div id="global-footer"></div>
+<script src="https://assets.stuebler.org/footer.js"></script>
+</body>
+</html>

@@ -3,22 +3,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/x-icon" href="https://assets.stuebler.org/favicon.ico">
-    <link rel="stylesheet" href="https://assets.stuebler.org/wall.css">
-    <title>Wartungsarbeiten</title>
+    <title>Wohnungsunterstützung & Lötkurse - Sabine Stübler</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="https://assets.stuebler.org/style.css">
+    <!-- Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
-<body>
-    <main class="container">
-        <div class="icon">🚧</div>
-        <h1>Wartungsarbeiten</h1>
-        <p>
-            Die Webseite befindet sich im Wartungsmodus
-        </p>
-        <div class="notice">
-            Eine Fertigstellung wird am 19.12.2026 um 18:00 Uhr erwartet
-        </div>
-    </main>
+<script> <!--Automatisches nach-unten-scrollen zu den Texten nach 5 Sekunden-->
+    setTimeout(() => {
+        document.getElementById("content").scrollIntoView({
+            behavior: "smooth"
+        });
+    }, 5000);
+</script>
 
+<body class="page-sabine">
+
+<header class="navbar">
+  <div class="nav-left">
+
+    <img class="nav-logo" src="/logo.png" alt="Logo">
+    
+    <a href="/" class="nav-item">
+      <i class="fa-solid fa-home"></i>
+      <span>Home</span>
+    </a>
+
+    <a href="/kontakt" class="nav-item">
+      <i class="fa-solid fa-comment"></i>
+      <span>Kontakt</span>
+    </a>
+  </div>
+</header>
+
+
+<header class="page-header">
+    <h1>MMag. Sabine Stübler</h1>
+    <p>Willkommen auf meiner Webseite!</p>
+</header>
+
+<main class="grid">
+<section class="big-card" id="content">
+    <img height="100" src="logo.png" class="standart" alt="Logo von Sabine Stübler">
+
+    <h2>Wohnunterstützung</h2>
+    
+    <h4>
+      Alltagshilfe | Reinigung | Kosmetik<br>
+      Einkauf | Kochen | Ämter | Freizeit
+    </h4>
+
+    <p><em>Ausführliche Informationen folgen in Kürze. Diese Seite befindet sich aktuell noch im Aufbau.</em></p>
+
+    <p>
+       Wenn Sie zu Fragen oder sich bei mir mir melden möchten, können Sie mich <a href="kontakt"><span style="text-decoration: underline;">hier</span></a> erreichen.
+    </p>
+
+    <img src="wohnunterstuetzung.jpg" alt="lächelnde Sabine Stübler">
+</section>
+
+<section class="big-card">
+    <img height="100" src="amatuerfunk.png" class="standart" alt="Logo des Amatuerfunks">
+    
+    <h2>Lötkurse vom Amateurfunkverein</h2>
+    
+    <p>
+      An alle Elektronik- und Amateurfunkbegeisterte, am 20. Februar findet im Realraum Brockmanngasse 15 Graz ein für alle offener Lötkurs statt.
+    </p>
+
+    <p>
+      Gelötet werden sowohl Bauteile auf Platinen als auch Kabel und Stecker.<!--, es wird auch eine eigene Antenne gebaut.-->
+    </p>
+
+    <!--
+    <p>
+      Anmeldungen werden noch entgegengenommen! Der Kurs dauert von 10.00-16.00 Uhr, für Interessierte open end. Der Materialbeitrag beträgt 30€. Veranstalter ist der Amateurfunkverein oevsv. Wir freuen uns auf eure Anmeldungen! Sabine Stübler
+    </p>
+    -->
+
+    <p>
+      Anmeldungen werden <a href="kontakt/loetkurs"><span style="text-decoration: underline;">hier</span></a> entgegengenommen. Veranstalter ist der Amateurfunkverein oevsv. Wir freuen uns auf eure Anmeldungen! Sabine Stübler
+    </p>
+
+    <img src="loetkurs.jpg" alt="Rolett-Lötplatine; fertig gelötet">
+</section>
+</main>
+
+<div id="global-footer"></div>
+<script src="https://assets.stuebler.org/footer.js"></script>
 </body>
 </html>
